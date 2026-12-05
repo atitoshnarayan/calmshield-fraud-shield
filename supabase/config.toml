@@ -1,0 +1,4 @@
+# Bolt project config
+
+[functions.analyze]
+verify_jwt = false
